@@ -1,0 +1,18 @@
+# Private project inputs and generated artifacts stay out of the public skill repo.
+.env
+.env.*
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.m4a
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+project-assets/
+projects/
+outputs/
+__pycache__/
