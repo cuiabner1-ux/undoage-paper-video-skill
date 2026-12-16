@@ -1,0 +1,6 @@
+interface:
+  display_name: 营养工厂论文解读
+  short_description: 从论文原图与对照数据制作通俗竖屏科普视频，配音和品牌尾版
+  default_prompt: 请用 $undoage-paper-video 将这篇论文制作成营养工厂视频号短片，核对原始数据并按实际口播剪辑。
+policy:
+  allow_implicit_invocation: true
